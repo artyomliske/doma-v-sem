@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#352117" viewBox="0 0 64 68" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+<path pathLength="1" d="M5 63V31a27 27 0 1 1 54 0v32Z"/>
+<path class="sun" stroke="none" fill="#ffb365" d="M26 44a14 14 0 0 1 28 0Z"/>
+<path pathLength="1" d="M5 45H59M20 7V63M20 54H59"/>
+</svg>
